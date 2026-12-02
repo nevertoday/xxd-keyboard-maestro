@@ -600,3 +600,10 @@
 
 /* Diagram step titles sit in narrow boxes: in the 8 other languages a long word (de Berechtigungen) hyphenates instead of breaking mid-word. Only titles, so file names in the text below (Engine.log) never get a hyphen. zh and en unchanged. */
 html:not([lang="en"]):not([lang="zh-CN"]) .fig-flow__box > b { -webkit-hyphens: auto; hyphens: auto; }
+
+/* 翻页：浏览器自带的跨页过渡，正文淡入，顶栏和侧栏两页一样所以看起来不动。
+   系统设了「减少动态效果」的人没有过渡；不认这条规则的浏览器照旧整页切换。 */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 160ms; }
+}
