@@ -197,8 +197,8 @@
   },
   "progress": {
     "done": "Terminé",
-    "resume": "Reprendre où vous en étiez : {title}",
-    "next": "À suivre : {title}",
+    "resume": "Reprendre où vous en étiez : {title}",
+    "next": "Étape suivante : {title}",
     "reset": "Effacer ma progression",
     "resetSure": "Cliquez encore une fois pour effacer",
     "resetDone": "Progression effacée."
