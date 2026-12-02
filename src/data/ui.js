@@ -69,6 +69,8 @@ const zh = {
   callout: { ok: "你应该看到", warn: "注意", no: "别这样做", tip: "小提示" },
   checkpoint: { title: "做到这里，检查一下", done: "都勾上了，可以去下一步。" },
   copy: { title: "复制下面这段", copy: "复制" },
+  // 学习进度（只记在读者自己的浏览器里）：侧栏的「做完了」、首页按钮「接着上次」、清掉记录
+  progress: { done: "做完了", resume: "接着上次：{title}", next: "接着做：{title}", reset: "清掉我的学习记录", resetSure: "再点一次，确认清掉", resetDone: "记录已经清掉。" },
   cmd: { done: "已复制命令", label: "复制命令：{c}" },
   reply: { title: "示意：Keyboard Maestro 里大概是这样" },
   tabs: { label: "选择" },
@@ -165,6 +167,7 @@ const en = {
   callout: { ok: "You should see", warn: "Heads up", no: "Don't do this", tip: "Tip" },
   checkpoint: { title: "Before moving on, check", done: "All ticked — on to the next step." },
   copy: { title: "Copy this", copy: "Copy" },
+  progress: { done: "Done", resume: "Pick up where you left off: {title}", next: "Up next: {title}", reset: "Clear my progress", resetSure: "Click again to clear it", resetDone: "Progress cleared." },
   cmd: { done: "Command copied", label: "Copy command: {c}" },
   // 示意的标题：开头那个词（Illustration）scripts/check-site.mjs 用来认出示意，翻译时冒号前放这种语言的同义词
   reply: { title: "Illustration: roughly what Keyboard Maestro shows" },

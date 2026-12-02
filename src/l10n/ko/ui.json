@@ -195,6 +195,14 @@
     "title": "복사해서 쓰세요",
     "copy": "복사"
   },
+  "progress": {
+    "done": "완료",
+    "resume": "지난번에 이어서: {title}",
+    "next": "다음 차례: {title}",
+    "reset": "내 학습 기록 지우기",
+    "resetSure": "한 번 더 누르면 지워져요",
+    "resetDone": "기록을 지웠어요."
+  },
   "cmd": {
     "done": "명령어를 복사했어요",
     "label": "명령어 복사: {c}"

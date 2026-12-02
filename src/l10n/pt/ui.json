@@ -195,6 +195,14 @@
     "title": "Copie isto",
     "copy": "Copiar"
   },
+  "progress": {
+    "done": "Concluído",
+    "resume": "Continue de onde parou: {title}",
+    "next": "A seguir: {title}",
+    "reset": "Apagar meu progresso",
+    "resetSure": "Clique de novo para apagar",
+    "resetDone": "Progresso apagado."
+  },
   "cmd": {
     "done": "Comando copiado",
     "label": "Copiar comando: {c}"

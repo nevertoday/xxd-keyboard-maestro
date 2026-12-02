@@ -195,6 +195,14 @@
     "title": "Copy this",
     "copy": "Copy"
   },
+  "progress": {
+    "done": "Done",
+    "resume": "Pick up where you left off: {title}",
+    "next": "Up next: {title}",
+    "reset": "Clear my progress",
+    "resetSure": "Click again to clear it",
+    "resetDone": "Progress cleared."
+  },
   "cmd": {
     "done": "Command copied",
     "label": "Copy command: {c}"

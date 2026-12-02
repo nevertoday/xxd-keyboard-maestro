@@ -195,6 +195,14 @@
     "title": "ここをコピー",
     "copy": "コピー"
   },
+  "progress": {
+    "done": "完了",
+    "resume": "前回の続き：{title}",
+    "next": "次はこちら：{title}",
+    "reset": "学習の記録を消す",
+    "resetSure": "もう一度押すと消えます",
+    "resetDone": "記録を消しました。"
+  },
   "cmd": {
     "done": "コマンドをコピーしました",
     "label": "コマンドをコピー：{c}"
